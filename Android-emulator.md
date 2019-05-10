@@ -1,0 +1,15 @@
+Скачиваем образ андроида x86 Atom. Образы Google Play не подойдут, т.к. они не предоставляют root.
+
+создаем новый эмулятор на базе образа x86 Atom. Запускаем эмулятор в терминале 
+
+`emulator @avd -writable-system`
+
+`adb root`
+
+`adb remount`
+
+`adb shell`
+
+echo '10.0.2.2 host.docker.internal'>>/etc/hosts
+
+После таких действий все запросы к host.docker.internal полетят на localhost компьютера.
