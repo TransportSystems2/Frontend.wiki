@@ -1,3 +1,5 @@
+https://dzone.com/articles/accessing-local-name-based
+
 Скачиваем образ андроида x86 Atom. Образы Google Play не подойдут, т.к. они не предоставляют root.
 
 создаем новый эмулятор на базе образа x86 Atom. Запускаем эмулятор в терминале 
