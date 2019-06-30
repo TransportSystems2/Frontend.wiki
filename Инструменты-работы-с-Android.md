@@ -8,3 +8,8 @@ _можно найти в `$androidsdk/platform-tools/$version/`_
 _можно найти в `$androidsdk/build-tools/$version/`_
 
 1. `aapt d permissions /path/to/com.your.package.apk` - отображает список permissions для апк.
+
+
+## Заметки
+
+`$androidsdk` для Mac - `/Users/$user/Library/Developer/Xamarin/android-sdk-macosx`
