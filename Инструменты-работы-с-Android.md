@@ -1,4 +1,4 @@
-## Полезные заметки для adb.
+## adb.
 _можно найти в `$androidsdk/platform-tools/$version/`_
 
 1. `adb shell am instrument` - справка по командам работы с запуском приложения.
