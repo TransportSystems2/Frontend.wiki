@@ -1,7 +1,11 @@
 brew cask uninstall java # uninstall java9
+
 brew tap caskroom/versions
+
 brew cask install java8 # install java8
+
 touch ~/.android/repositories.cfg # without this file, error will occur on next step
+
 brew cask install android-sdk
 
 https://dzone.com/articles/accessing-local-name-based
